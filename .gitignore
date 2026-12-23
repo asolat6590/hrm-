@@ -1,0 +1,43 @@
+# dependencies
+/node_modules
+.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+/build
+next-env.d.ts
+*.tsbuildinfo
+
+# testing
+/coverage
+/test-results/
+/playwright-report/
+
+# secrets: никогда не коммитить
+.env
+.env.*
+!.env.example
+*.pem
+
+# local database
+/data/
+*.db
+*.db-journal
+*.sqlite
+
+# misc
+.DS_Store
+npm-debug.log*
+.pnpm-debug.log*
+.vercel
+
+# generated from node_modules (scripts/copy-map-worker.mjs)
+/public/maplibre/
+
+# vitest cache
+/.vitest/
+
+# personal Claude Code settings
+.claude/settings.local.json

@@ -1,0 +1,1 @@
+ALTER TABLE `employees` ADD `phone_tracking` integer DEFAULT false NOT NULL;

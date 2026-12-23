@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "office-crm": {
+      "type": "http",
+      "url": "http://127.0.0.1:3100/mcp",
+      "headersHelper": "node mcp-server/headers.mjs"
+    }
+  }
+}

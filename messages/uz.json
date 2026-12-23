@@ -1,0 +1,378 @@
+{
+  "common": {
+    "appName": "Ofis-CRM",
+    "company": "Veb-studiya",
+    "logout": "Chiqish",
+    "save": "Saqlash",
+    "saving": "Saqlanmoqda…",
+    "cancel": "Bekor qilish",
+    "back": "Orqaga",
+    "language": "Til",
+    "roles": {
+      "admin": "Administrator",
+      "employee": "Xodim"
+    },
+    "statuses": {
+      "off_work": "Ishda emas",
+      "out_of_office": "Ofisdan tashqarida",
+      "in_office": "Ofisda"
+    }
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "employees": "Xodimlar",
+    "clients": "Mijozlar",
+    "requests": "Buyurtmalar",
+    "office": "Ofis rejasi",
+    "map": "Xarita",
+    "reports": "Hisobotlar"
+  },
+  "login": {
+    "title": "Tizimga kirish",
+    "subtitle": "Veb-studiya ofisi: xodimlar, mijozlar, buyurtmalar",
+    "username": "Login",
+    "password": "Parol",
+    "submit": "Kirish",
+    "submitting": "Kirilmoqda…",
+    "invalid": "Login yoki parol noto‘g‘ri",
+    "failed": "Kirib bo‘lmadi. Qayta urinib ko‘ring"
+  },
+  "home": {
+    "greeting": "Assalomu alaykum, {name}!",
+    "youAre": "Siz quyidagicha kirdingiz",
+    "workplace": "Ish joyingiz",
+    "noWorkplace": "belgilanmagan",
+    "team": "Jamoa hozir",
+    "people": "{count} kishi",
+    "openEmployees": "Xodimlar ro‘yxatini ochish",
+    "adminHint": "Siz administratorsiz: xodimlarni qo‘shishingiz va o‘zgartirishingiz mumkin."
+  },
+  "employees": {
+    "title": "Xodimlar",
+    "subtitle": "Jamoada {count} xodim",
+    "add": "Xodim qo‘shish",
+    "edit": "O‘zgartirish",
+    "search": "Ism, lavozim yoki login bo‘yicha qidirish",
+    "empty": "Hech kim topilmadi",
+    "workplace": "Joy",
+    "noWorkplace": "joysiz",
+    "newTitle": "Yangi xodim",
+    "editTitle": "Xodimni o‘zgartirish",
+    "fields": {
+      "fullName": "Ism va familiya",
+      "position": "Lavozim",
+      "username": "Login",
+      "usernameHint": "Lotin harflari, raqamlar, nuqta, chiziqcha. 3 dan 32 belgigacha",
+      "password": "Parol",
+      "passwordNewHint": "Kamida 8 belgi. Xodim saytga shu parol bilan kiradi",
+      "passwordEditHint": "Parolni o‘zgartirmaslik uchun bo‘sh qoldiring",
+      "workplace": "Ish joyi",
+      "noWorkplace": "Ish joyisiz"
+    },
+    "errors": {
+      "required": "Bu maydonni to‘ldiring",
+      "username_taken": "Bu login band",
+      "bad_username": "Login: lotin harflari, raqamlar, nuqta, chiziqcha, 3–32 belgi",
+      "weak_password": "Parol kamida 8 belgidan iborat bo‘lishi kerak",
+      "workplace_taken": "Bu joy allaqachon band",
+      "forbidden": "Xodimlarni faqat administrator o‘zgartira oladi",
+      "not_found": "Xodim topilmadi",
+      "unknown": "Nimadir xato ketdi. Qayta urinib ko‘ring"
+    }
+  },
+  "clients": {
+    "title": "Mijozlar",
+    "subtitle": "{count} mijoz",
+    "add": "Mijoz qo‘shish",
+    "edit": "O‘zgartirish",
+    "search": "Ism, telefon yoki manzil bo‘yicha qidirish",
+    "empty": "Mijozlar topilmadi",
+    "newTitle": "Yangi mijoz",
+    "editTitle": "Mijozni o‘zgartirish",
+    "onMap": "Mijozlar xaritada",
+    "openRequests": "{count, plural, =0 {ochiq buyurtma yo‘q} other {# ta ochiq buyurtma}}",
+    "fields": {
+      "name": "Nomi yoki ismi",
+      "phone": "Telefon",
+      "phoneHint": "Masalan: +998 90 123-45-67",
+      "address": "Manzil",
+      "addressHint": "Ko‘cha, uy, mo‘ljal",
+      "point": "Xaritadagi nuqta",
+      "pointHint": "Xaritani bosing yoki belgini suring",
+      "pointChosen": "Nuqta tanlandi: {lat}, {lng}",
+      "note": "Izoh"
+    },
+    "errors": {
+      "required": "Bu maydonni to‘ldiring",
+      "bad_phone": "Telefon: raqamlar, bo‘shliq, + ( ) -, 7 dan 20 belgigacha",
+      "no_point": "Manzilni xaritada belgilang",
+      "forbidden": "Buni faqat administrator qila oladi",
+      "not_found": "Mijoz topilmadi",
+      "unknown": "Nimadir xato ketdi. Qayta urinib ko‘ring"
+    }
+  },
+  "requests": {
+    "title": "Buyurtmalar",
+    "subtitle": "{count} ta buyurtma",
+    "mineSubtitle": "Siz mas’ul bo‘lgan buyurtmalar",
+    "add": "Yangi buyurtma",
+    "empty": "Bunday holatdagi buyurtmalar yo‘q",
+    "all": "Hammasi",
+    "number": "Buyurtma №{number}",
+    "client": "Mijoz",
+    "description": "Tavsif",
+    "assignee": "Mas’ul",
+    "noAssignee": "Tayinlanmagan",
+    "due": "Muddat",
+    "noDue": "muddatsiz",
+    "overdue": "muddati o‘tgan",
+    "created": "Yaratilgan",
+    "open": "Ochish",
+    "statuses": {
+      "new": "Yangi",
+      "assigned": "Tayinlangan",
+      "in_progress": "Jarayonda",
+      "done": "Bajarildi"
+    },
+    "newTitle": "Yangi buyurtma",
+    "assignTitle": "Mas’ulni tayinlash",
+    "assign": "Tayinlash",
+    "unassign": "Olib tashlash",
+    "statusTitle": "Holat",
+    "changeStatus": "Holatni o‘zgartirish",
+    "saved": "Saqlandi",
+    "clientOnMap": "Mijoz xaritada",
+    "call": "Qo‘ng‘iroq qilish",
+    "statusHint": "Mas’ul tanlanganda «Tayinlangan» holati o‘zi qo‘yiladi",
+    "fields": {
+      "client": "Mijoz",
+      "chooseClient": "Mijozni tanlang",
+      "description": "Nima qilish kerak",
+      "assignee": "Mas’ul",
+      "dueDate": "Muddat"
+    },
+    "errors": {
+      "required": "Bu maydonni to‘ldiring",
+      "not_found": "Topilmadi",
+      "forbidden": "Huquq yetarli emas",
+      "needs_assignee": "Avval mas’ulni tayinlang",
+      "bad_date": "Noto‘g‘ri sana",
+      "unknown": "Nimadir xato ketdi. Qayta urinib ko‘ring"
+    }
+  },
+  "office": {
+    "title": "Ofis rejasi",
+    "subtitle": "Ish joylari, kompyuterlar va zonalar",
+    "modes": {
+      "select": "Tanlash",
+      "seat": "Joy qo‘yish",
+      "zone": "Zona chizish"
+    },
+    "hints": {
+      "select": "O‘zgartirish uchun joy yoki zonani bosing. Siljitish uchun suring.",
+      "seat": "Rejani bosing — u yerda yangi ish joyi paydo bo‘ladi.",
+      "zone": "Sichqoncha tugmasini bosib turib, to‘rtburchak chizing.",
+      "view": "Kim o‘tirganini ko‘rish uchun joyni bosing."
+    },
+    "upload": "Reja rasmini yuklash",
+    "uploading": "Yuklanmoqda…",
+    "uploadHint": "PNG, JPG yoki WEBP, 8 MB gacha",
+    "removeImage": "Rasmni olib tashlash",
+    "random": "Tasodifiy reja",
+    "randomConfirm": "Barcha joylar va zonalar qaytadan yaratiladi. Xodimlar joylarini tartib bo‘yicha saqlaydi.",
+    "randomYes": "Ha, qayta yaratish",
+    "generatedNote": "Hozircha o‘z rasmingiz yo‘q — chizilgan reja ko‘rsatilmoqda.",
+    "seat": "Joy {code}",
+    "seatCode": "Joy raqami",
+    "pcCode": "Kompyuter raqami",
+    "pcHint": "Masalan: ПК-01",
+    "employee": "Xodim",
+    "free": "Bo‘sh",
+    "occupiedBy": "hozir: {name}",
+    "seatsTotal": "{count} ta joy",
+    "freeSeats": "bo‘sh: {count}",
+    "zoneKind": "Zona turi",
+    "zoneLabel": "Nomi (ixtiyoriy)",
+    "newSeat": "Yangi joy",
+    "newZone": "Yangi zona",
+    "delete": "O‘chirish",
+    "save": "Saqlash",
+    "saved": "Saqlandi",
+    "close": "Yopish",
+    "search": "Xodimni rejadan topish",
+    "legend": "Belgilar",
+    "nothingSelected": "Rejadan joy yoki zonani tanlang",
+    "zones": {
+      "open_space": "Ochiq ish maydoni",
+      "reception": "Qabulxona",
+      "kitchen": "Oshxona",
+      "meeting": "Majlislar xonasi",
+      "restroom": "Hojatxona",
+      "director": "Rahbar xonasi",
+      "lounge": "Dam olish zonasi",
+      "server": "Server xonasi",
+      "storage": "Ombor",
+      "quiet": "Sokin xona",
+      "other": "Boshqa"
+    },
+    "errors": {
+      "forbidden": "Rejani faqat administrator o‘zgartira oladi",
+      "invalid": "Maydonlarni tekshiring",
+      "code_taken": "Bunday joy raqami bor",
+      "pc_taken": "Bunday kompyuter raqami bor",
+      "not_found": "Topilmadi — sahifani yangilang",
+      "unknown": "Nimadir xato ketdi. Qayta urinib ko‘ring",
+      "too_big": "Fayl 8 MB dan katta",
+      "bad_type": "PNG, JPG yoki WEBP rasm kerak",
+      "bad_image": "Rasmni o‘qib bo‘lmadi",
+      "no_file": "Faylni tanlang"
+    },
+    "liveCount": "{count} kishi harakatda"
+  },
+  "attendance": {
+    "gateTitle": "Assalomu alaykum, {name}!",
+    "gateText": "Ish kunini boshlash uchun kelganingizni belgilang.",
+    "checkIn": "Men keldim",
+    "lateWarning": "Hozir kechikish hisoblanadi: ish kuni boshlanganidan {minutes} daqiqa o'tdi.",
+    "rules": "Ish kuni {start} da boshlanadi. {deadline} dan keyin kelish — kechikish.",
+    "finishedToday": "Bugun ishni {time} da tugatgansiz. Qaytgan bo'lsangiz, yana belgilang.",
+    "noSeat": "Ish joyi hali biriktirilmagan",
+    "checkedInAt": "Bugun kelgan vaqt",
+    "onTime": "O'z vaqtida",
+    "lateBy": "Kechikish {minutes} daq",
+    "finish": "Ishni tugatish",
+    "finishConfirm": "Ish kunini tugatasizmi?",
+    "finishYes": "Ha, tugatish",
+    "cancel": "Bekor qilish",
+    "todayTitle": "Bugungi belgilar",
+    "cameCount": "Keldi: {came} / {total}",
+    "notCheckedIn": "{deadline} dan keyin belgilanmaganlar",
+    "beforeDeadline": "Ro'yxat {deadline} dan keyin chiqadi — hozircha kechikish emas.",
+    "everyoneIn": "Hamma belgilandi.",
+    "dayOff": "Sozlamalar bo'yicha bugun dam olish kuni — kechikish hisoblanmaydi.",
+    "lateToday": "Bugun kechikkanlar",
+    "errors": {
+      "already_in": "Siz kelganingizni allaqachon belgilagansiz.",
+      "not_in": "Siz hali kelganingizni belgilamagansiz.",
+      "forbidden": "Tizimga qaytadan kiring.",
+      "unknown": "Saqlab bo'lmadi. Qaytadan urinib ko'ring."
+    },
+    "trackingNotice": "Telefoningiz geolokatsiyaga ruxsat so'raydi. «Men keldim» bosilgandan «Ishni tugatish»gacha administrator qayerdaligingizni xaritada ko'radi."
+  },
+  "map": {
+    "title": "Shahar xaritasi",
+    "subtitle": "Xodimlar hozir qayerda: ofisda va ofisdan tashqarida. Har 3 soniyada yangilanadi.",
+    "live": "Ma'lumotlar real vaqtda yangilanmoqda",
+    "offline": "Server bilan aloqa yo'q — qayta urinilmoqda",
+    "inOffice": "Ofisda: {count}",
+    "outside": "Ofisdan tashqarida: {count}",
+    "nobody": "Hech kim",
+    "showOffice": "Ofisni xaritada ko'rsatish",
+    "arrived": "yetib keldi",
+    "kmLeft": "{km} km qoldi",
+    "updated": "{seconds} soniya oldin yangilandi",
+    "reasons": {
+      "lunch": "Tushlik",
+      "client_visit": "Buyurtma bo'yicha chiqish",
+      "personal": "Shaxsiy",
+      "end_of_day": "Ish kuni tugadi"
+    },
+    "sources": {
+      "simulator": "imitatsiya",
+      "sensor": "datchik",
+      "phone": "telefon"
+    },
+    "phone": {
+      "sending": "Geolokatsiya yuborilmoqda",
+      "denied": "Geolokatsiya taqiqlangan",
+      "unsupported": "Geolokatsiya mavjud emas"
+    },
+    "tracker": {
+      "states": {
+        "waiting": "Joylashuvingiz aniqlanmoqda…",
+        "sending": "Joylashuvingiz administratorga yuborilmoqda",
+        "denied": "Geolokatsiyaga ruxsat berilmagan",
+        "noSignal": "Telefon joylashuvni aniqlay olmayapti",
+        "offline": "Server bilan aloqa yo'q",
+        "insecure": "Bu yerda geolokatsiya mavjud emas"
+      },
+      "keepOpen": "«Ishni tugatish» tugmasini bosganingizda yuborish to'xtaydi. Bu sahifani yopmang va ekranni o'chirmang.",
+      "help": {
+        "denied": "Brauzer sozlamalarida bu saytga geolokatsiyaga ruxsat bering va sahifani yangilang.",
+        "noSignal": "Telefonda geolokatsiyani yoqing. O'zimiz qayta urinamiz.",
+        "offline": "Internet paydo bo'lishi bilan o'zimiz qayta urinamiz.",
+        "insecure": "Saytni telefonda https:// bilan boshlanadigan manzil orqali oching."
+      },
+      "title": "Telefon orqali kuzatuv",
+      "follow": "Xaritada kuzatish",
+      "following": "Xarita xodimga ergashmoqda",
+      "onlineAgo": "Aloqada · {seconds} soniya oldin",
+      "lost": "Signal yo'q · oxirgi ma'lumot {time}",
+      "waitingPhone": "{time} da keldi · telefon signali kutilmoqda",
+      "notStarted": "Hali ishga kelmagan",
+      "finished": "Ishni {time} da tugatdi",
+      "since": "{time} dan beri yo'l: {km} km",
+      "accuracy": "aniqlik ±{m} m"
+    }
+  },
+  "simulator": {
+    "on": "Harakat imitatsiyasi yoqilgan",
+    "off": "Harakat imitatsiyasi o'chirilgan",
+    "start": "Imitatsiyani yoqish",
+    "stop": "O'chirish",
+    "starting": "Yoqilmoqda…",
+    "stopping": "O'chirilmoqda…",
+    "errors": {
+      "forbidden": "Buni faqat administrator qila oladi.",
+      "no_token": ".env.local faylida POSITIONS_API_TOKEN yo'q.",
+      "start_failed": "Imitatsiyani ishga tushirib bo'lmadi. pnpm sim on buyrug'ini sinab ko'ring."
+    }
+  },
+  "reports": {
+    "title": "Hisobotlar",
+    "subtitle": "Tanlangan davr bo'yicha davomat — Excel faylini yuklab oling.",
+    "from": "Dan",
+    "to": "Gacha",
+    "show": "Ko'rsatish",
+    "download": "Excel yuklab olish",
+    "presets": {
+      "today": "Bugun",
+      "week": "Shu hafta",
+      "month": "Shu oy",
+      "lastMonth": "O'tgan oy"
+    },
+    "previewTitle": "Davr bo'yicha umumiy",
+    "previewText": "«Umumiy» varag'i shunday ko'rinadi. «Kunlar bo'yicha» varag'ida {days} qator.",
+    "duration": "{h} soat {m} daq",
+    "errors": {
+      "bad_date": "Ikkala sanani tanlang.",
+      "from_after_to": "«Dan» sanasi «Gacha» sanasidan keyin.",
+      "too_long": "Davr bir yildan oshmasligi kerak."
+    },
+    "excel": {
+      "sheetSummary": "Umumiy",
+      "sheetDays": "Kunlar bo'yicha",
+      "period": "Davr",
+      "generated": "Tuzilgan",
+      "total": "Jami",
+      "employee": "Xodim",
+      "daysWorked": "Ishda bo'lgan kunlar",
+      "lateCount": "Kechikishlar",
+      "hoursInOffice": "Ofisda soat",
+      "hoursOutOfOffice": "Ofisdan tashqarida soat",
+      "date": "Sana",
+      "checkIn": "Kelgan vaqt",
+      "checkOut": "Ketgan vaqt",
+      "lateMinutes": "Kechikish, daq"
+    }
+  },
+  "officeLive": {
+    "title": "Hozir ofisda kimlar bor",
+    "openPlan": "Rejani ochish",
+    "inOffice": "{count, plural, =0 {Hozir ofisda hech kim yo''q} other {Ofisda # kishi}}",
+    "noPlace": "Joyi noma'lum: {names}",
+    "unknownPlace": "Zona aniqlanmadi",
+    "lastMark": "Oxirgi belgi: {time}",
+    "offline": "Server bilan aloqa yo'q — oxirgi ma'lumotlar ko'rsatilgan."
+  }
+}
